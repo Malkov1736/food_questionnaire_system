@@ -1,0 +1,432 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\foodquestionnairesystem\\foodquestionnairesystem\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\registerform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questionnaireform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questionnaireform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questioncontrol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questioncontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questioncontrol.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\questionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\questionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|c:\\users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\foodquestionnairesystem\\foodquestionnairesystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\addeditquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\addeditquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\addeditquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\addeditquestionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\addeditquestionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\addeditquestionform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\resultsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\resultsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\resultsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\managequestionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\managequestionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\managequestionsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\managequestionsform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\managequestionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\managequestionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\createquestionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\createquestionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\createquestionnaireform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\createquestionnaireform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\foodquestionnairesystem\\createquestionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C30EEEF4-16A5-4407-B77B-71BEAE0E27A0}|FoodQuestionnaireSystem\\FoodQuestionnaireSystem.csproj|solutionrelative:foodquestionnairesystem\\createquestionnaireform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:18:39.799Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RegisterForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\RegisterForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\RegisterForm.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T11:33:16.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:18:15.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "QuestionControl.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionControl.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionControl.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAMwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:25:15.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuestionControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionControl.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionControl.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:25:03.832Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "QuestionControl.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionControl.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionControl.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionControl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAALQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:25:24.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "QuestionnaireForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAcwJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:24:24.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuestionnaireForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionnaireForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionnaireForm.Designer.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAcwEwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:23:21.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\Form1.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\Form1.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:18:05.542Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\QuestionnaireForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\QuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\QuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:23:05.006Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\RegisterForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAIQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:53:33.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\RegisterForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\RegisterForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:53:19.311Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddEditQuestionForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "ViewState": "AgIAAKAAAAAAAAAAAAAAwL4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:28:34.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddEditQuestionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\AddEditQuestionForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\AddEditQuestionForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:28:23.371Z",
+              "EditorCaption": " [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddEditQuestionForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\AddEditQuestionForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\AddEditQuestionForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\AddEditQuestionForm.Designer.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAAwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:28:30.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ResultsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ResultsForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ResultsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:29:03.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DatabaseHelper.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\DatabaseHelper.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\DatabaseHelper.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\DatabaseHelper.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\DatabaseHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:20:11.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ResultsForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ResultsForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ResultsForm.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwDIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:29:14.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ResultsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ResultsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ResultsForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ResultsForm.Designer.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAAwG4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:29:09.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ManageQuestionsForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAAHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:27:59.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ManageQuestionsForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ManageQuestionsForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ManageQuestionsForm.Designer.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAwGYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:27:49.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ManageQuestionsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\ManageQuestionsForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\ManageQuestionsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\ManageQuestionsForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:27:43.908Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CreateQuestionnaireForm.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:27:22.525Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateQuestionnaireForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.Designer.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.Designer.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.Designer.cs",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.Designer.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAwGwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:27:01.145Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CreateQuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "DocumentMoniker": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "RelativeDocumentMoniker": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs",
+              "ToolTip": "C:\\Users\\\u0441\u0442\u0443\u0434\u0435\u043D\u0442\\source\\repos\\FoodQuestionnaireSystem\\FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "RelativeToolTip": "FoodQuestionnaireSystem\\CreateQuestionnaireForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T10:26:41.083Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
